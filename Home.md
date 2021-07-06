@@ -8,6 +8,7 @@ Create with [Spring Initializr](https://start.spring.io/) a proyect with this op
 
 
 1.Create a [Data Model](https://github.com/silvericedan/kafka-windowcount/commit/6e2c1c972c70befc454ad7e98396919154a5e9ac)
+
 2.Create your business logic
 3.Define your Input-Output Channels
 4.Create your Binding Interface
