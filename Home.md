@@ -11,5 +11,5 @@ Create with [Spring Initializr](https://start.spring.io/) a proyect with this op
 2. Create your business logic
 3. Define your [Input-Output Channels](https://github.com/silvericedan/kafka-windowcount/commit/70191a271eada4f22298427f6e343dd197c2b875)      
 In this case, we define a consumer timestamp extractor Bean "invoiceTimesExtractor", to extract the time from the message record and define the time window.
-4. Create your Binding Interface
+4. Create your [Binding Interface](https://github.com/silvericedan/kafka-windowcount/commit/0a2fefdf87f0fb709217eb799258e30bd7e39196)
 5. Create your Listener Method
