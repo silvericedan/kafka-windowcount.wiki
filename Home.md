@@ -7,9 +7,8 @@ Create with [Spring Initializr](https://start.spring.io/) a proyect with this op
 <img width="1286" alt="Screen Shot 2021-07-06 at 15 55 38" src="https://user-images.githubusercontent.com/47505345/124652589-a7ee9180-de72-11eb-816a-275b89d731b4.png">
 
 
-1.Create a [Data Model](https://github.com/silvericedan/kafka-windowcount/commit/6e2c1c972c70befc454ad7e98396919154a5e9ac)
-
-2.Create your business logic
-3.Define your Input-Output Channels
-4.Create your Binding Interface
-5.Create your Listener Method
+1. Create a [Data Model](https://github.com/silvericedan/kafka-windowcount/commit/6e2c1c972c70befc454ad7e98396919154a5e9ac)
+2. Create your business logic
+3. Define your Input-Output Channels
+4. Create your Binding Interface
+5. Create your Listener Method
